@@ -1,0 +1,19 @@
+# Backend API
+fastapi
+uvicorn
+
+# Database
+sqlalchemy
+pymysql
+cryptography
+
+# Data processing
+pandas
+numpy
+scikit-learn
+
+# Embedding model
+sentence-transformers
+
+# Vector search
+faiss-cpu

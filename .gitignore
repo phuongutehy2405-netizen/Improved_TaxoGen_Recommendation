@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Raw & processed data (regenerate via pipeline/, far too large for git — see Huong_Dan.md)
+data/raw/
+data/processed/
+
+# Frontend (has its own .gitignore too, kept here for safety)
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+
+# Environment / local secrets
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Claude Code local state
+.claude/
+
+paper/
